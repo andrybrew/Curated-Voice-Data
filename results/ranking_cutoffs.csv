@@ -1,0 +1,7 @@
+community,k,leave,fall_below_2k,spearman
+NFT,10,2,2,0.636
+NFT,50,9,8,0.643
+NFT,100,17,12,0.682
+DeFi,10,1,1,0.842
+DeFi,50,6,2,0.834
+DeFi,100,12,8,0.866
