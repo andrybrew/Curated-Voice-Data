@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these data or code, please cite them as below."
-title: "Bought, automated or earned? Separating the sources of attention in Web3 communities on X (data and code)"
+title: "Bought, automated or earned: how bots and paid mentions shape who appears influential in global Web3 communities on X (data and code)"
 authors:
   - family-names: Alamsyah
     given-names: Andry
@@ -16,5 +16,5 @@ authors:
     affiliation: "School of Economics and Business, Telkom University"
 repository-code: "https://github.com/andrybrew/Curated-Voice-Data"
 license: CC-BY-4.0
-version: "2.0"
-date-released: 2026-11-22
+version: "2.1"
+date-released: 2026-12-23
